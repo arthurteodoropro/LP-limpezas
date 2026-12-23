@@ -154,9 +154,9 @@ h1{font-size:5vw;letter-spacing:-.063em;line-height:1.06;font-weight:820;margin:
  height:100%;
  object-fit:cover;
 }
-.before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.before{background:var(--ice);clip-path:inset(0 calc(100% - var(--split)) 0 0)}
 /* A foto vertical do sofá inclui uma área maior da parede. */
-.sofa .before img{width:148%;height:auto;left:-27%;top:-84%}
+.sofa .before img{width:148%;height:197.3333%;left:-27%;top:-84%}
 .comparison span{
  position:absolute;
  top:16px;

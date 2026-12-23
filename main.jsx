@@ -72,10 +72,10 @@ function ServiceStrip(){
 function Comparison({folder,title,position,setPosition,active}){
  const path='/antes-depois/'+folder
  return <div className={'comparison '+folder} style={{'--split':position+'%'}}>
-  <img loading="lazy" src={path+'/depois.jpeg'} alt={title+' depois da limpeza'}/>
+  <img loading={active?"eager":"lazy"} src={path+'/depois.jpeg'} alt={title+' depois da limpeza'}/>
   <span className="after-label">Depois</span>
   <div className="before">
-   <img loading="lazy" src={path+'/antes.jpeg'} alt={title+' antes da limpeza'}/>
+   <img loading={active?"eager":"lazy"} src={path+'/antes.jpeg'} alt={title+' antes da limpeza'}/>
    <span>Antes</span>
   </div>
   {active && <input type="range" min="0" max="100" value={position}
